@@ -3169,7 +3169,7 @@ MonoBehaviour:
   cost: 1
   target: {fileID: 0}
   targetTag: 
-  duration: 0
+  duration: 5
   preConditions:
   - key: atHospital
     value: 0
@@ -3193,7 +3193,7 @@ MonoBehaviour:
   actionName: GoHome
   cost: 1
   target: {fileID: 0}
-  targetTag: 
+  targetTag: Home
   duration: 0
   preConditions:
   - key: isCured
